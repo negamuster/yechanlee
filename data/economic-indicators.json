@@ -3,8 +3,8 @@
   "series": [
     {
       "id": "cpi",
-      "collectedAt": "2026-11-29T22:47:27.006Z",
-      "attemptedAt": "2026-11-29T22:47:27.006Z",
+      "collectedAt": "2026-12-01T07:09:46.153Z",
+      "attemptedAt": "2026-12-01T07:09:46.153Z",
       "error": null,
       "failureReason": null,
       "retrievedVia": "bls",
@@ -344,8 +344,8 @@
     },
     {
       "id": "unemployment",
-      "collectedAt": "2026-11-29T22:47:27.006Z",
-      "attemptedAt": "2026-11-29T22:47:27.006Z",
+      "collectedAt": "2026-12-01T07:09:46.153Z",
+      "attemptedAt": "2026-12-01T07:09:46.153Z",
       "error": null,
       "failureReason": null,
       "retrievedVia": "bls",
@@ -686,8 +686,8 @@
     },
     {
       "id": "effr",
-      "collectedAt": "2026-11-29T22:47:27.006Z",
-      "attemptedAt": "2026-11-29T22:47:27.006Z",
+      "collectedAt": "2026-12-01T07:09:46.153Z",
+      "attemptedAt": "2026-12-01T07:09:46.153Z",
       "error": null,
       "failureReason": null,
       "retrievedVia": "nyfed",
@@ -6612,6 +6612,10 @@
         },
         {
           "date": "2026-11-25",
+          "value": 3.88
+        },
+        {
+          "date": "2026-11-27",
           "value": 3.88
         }
       ]
