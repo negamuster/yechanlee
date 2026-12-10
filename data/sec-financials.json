@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "attemptedAt": "2026-12-09T14:51:28.791Z",
+  "attemptedAt": "2026-12-10T05:46:00.439Z",
   "companies": {
     "AAPL": {
       "symbol": "AAPL",
@@ -3359,7 +3359,7 @@
       "source": "SEC EDGAR",
       "cik": "0000320193",
       "company": "Apple Inc.",
-      "fetchedAt": 1796827888226,
+      "fetchedAt": 1796881559933,
       "stale": false,
       "status": "ok",
       "tickerSource": "https://www.sec.gov/files/company_tickers.json",
@@ -4326,6 +4326,258 @@
         }
       ],
       "quarterly": [
+        {
+          "start_date": "2026-07-27",
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
+          "fiscal_period": "Q",
+          "accounting_standard": "us-gaap",
+          "form": "10-Q",
+          "amended": false,
+          "calculated": false,
+          "source_filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+          "financials": {
+            "income_statement": {
+              "revenues": {
+                "value": 115844000000,
+                "unit": "USD",
+                "label": "Revenues",
+                "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-07-27",
+                    "end_date": "2026-10-25",
+                    "tag": "Revenues",
+                    "value": 115844000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  }
+                ]
+              },
+              "operating_income_loss": {
+                "value": 77520000000,
+                "unit": "USD",
+                "label": "OperatingIncomeLoss",
+                "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-07-27",
+                    "end_date": "2026-10-25",
+                    "tag": "OperatingIncomeLoss",
+                    "value": 77520000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  }
+                ]
+              },
+              "net_income_loss": {
+                "value": 65287000000,
+                "unit": "USD",
+                "label": "NetIncomeLoss",
+                "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-07-27",
+                    "end_date": "2026-10-25",
+                    "tag": "NetIncomeLoss",
+                    "value": 65287000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  }
+                ]
+              },
+              "diluted_earnings_per_share": {
+                "value": 2.7,
+                "unit": "USD/shares",
+                "label": "EarningsPerShareDiluted",
+                "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-07-27",
+                    "end_date": "2026-10-25",
+                    "tag": "EarningsPerShareDiluted",
+                    "value": 2.7,
+                    "unit": "USD/shares",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  }
+                ]
+              }
+            },
+            "balance_sheet": {
+              "equity": {
+                "value": 266666000000,
+                "unit": "USD",
+                "label": "StockholdersEquity",
+                "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "end_date": "2026-10-25",
+                    "tag": "StockholdersEquity",
+                    "value": 266666000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  }
+                ]
+              },
+              "liabilities": {
+                "value": 105522000000,
+                "unit": "USD",
+                "label": "Liabilities",
+                "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "end_date": "2026-10-25",
+                    "tag": "Liabilities",
+                    "value": 105522000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  }
+                ]
+              }
+            },
+            "cash_flow_statement": {
+              "operating_cash_flow": {
+                "value": 48254000000,
+                "unit": "USD",
+                "label": "NetCashProvidedByUsedInOperatingActivities",
+                "calculation": "difference",
+                "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-10-25",
+                    "tag": "NetCashProvidedByUsedInOperatingActivities",
+                    "value": 122675000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
+                  {
+                    "accession": "0001045810-26-000075",
+                    "form": "10-Q",
+                    "filing_date": "2026-08-26",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-07-26",
+                    "tag": "NetCashProvidedByUsedInOperatingActivities",
+                    "value": 74421000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html",
+                    "revised": false
+                  }
+                ]
+              },
+              "capital_expenditures": {
+                "value": 4422000000,
+                "unit": "USD",
+                "label": "PaymentsToAcquireProductiveAssets",
+                "basis": "productive_assets",
+                "calculation": "difference",
+                "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-10-25",
+                    "tag": "PaymentsToAcquireProductiveAssets",
+                    "value": 8856000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
+                  {
+                    "accession": "0001045810-26-000075",
+                    "form": "10-Q",
+                    "filing_date": "2026-08-26",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-07-26",
+                    "tag": "PaymentsToAcquireProductiveAssets",
+                    "value": 4434000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html",
+                    "revised": false
+                  }
+                ]
+              },
+              "free_cash_flow": {
+                "value": 43832000000,
+                "unit": "USD",
+                "basis": "productive_assets",
+                "calculation": "ocf_minus_capex",
+                "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-10-25",
+                    "tag": "NetCashProvidedByUsedInOperatingActivities",
+                    "value": 122675000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
+                  {
+                    "accession": "0001045810-26-000075",
+                    "form": "10-Q",
+                    "filing_date": "2026-08-26",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-07-26",
+                    "tag": "NetCashProvidedByUsedInOperatingActivities",
+                    "value": 74421000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html",
+                    "revised": false
+                  },
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-10-25",
+                    "tag": "PaymentsToAcquireProductiveAssets",
+                    "value": 8856000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
+                  {
+                    "accession": "0001045810-26-000075",
+                    "form": "10-Q",
+                    "filing_date": "2026-08-26",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-07-26",
+                    "tag": "PaymentsToAcquireProductiveAssets",
+                    "value": 4434000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html",
+                    "revised": false
+                  }
+                ]
+              }
+            }
+          }
+        },
         {
           "start_date": "2026-04-27",
           "end_date": "2026-07-26",
@@ -6029,278 +6281,38 @@
               }
             }
           }
-        },
-        {
-          "start_date": "2024-07-29",
-          "end_date": "2024-10-27",
-          "filing_date": "2024-11-20",
-          "fiscal_period": "Q",
-          "accounting_standard": "us-gaap",
-          "form": "10-Q",
-          "amended": false,
-          "calculated": false,
-          "source_filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-          "financials": {
-            "income_statement": {
-              "revenues": {
-                "value": 35082000000,
-                "unit": "USD",
-                "label": "Revenues",
-                "sources": [
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "start_date": "2024-07-29",
-                    "end_date": "2024-10-27",
-                    "tag": "Revenues",
-                    "value": 35082000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  }
-                ]
-              },
-              "operating_income_loss": {
-                "value": 21869000000,
-                "unit": "USD",
-                "label": "OperatingIncomeLoss",
-                "sources": [
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "start_date": "2024-07-29",
-                    "end_date": "2024-10-27",
-                    "tag": "OperatingIncomeLoss",
-                    "value": 21869000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  }
-                ]
-              },
-              "net_income_loss": {
-                "value": 19309000000,
-                "unit": "USD",
-                "label": "NetIncomeLoss",
-                "sources": [
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "start_date": "2024-07-29",
-                    "end_date": "2024-10-27",
-                    "tag": "NetIncomeLoss",
-                    "value": 19309000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  }
-                ]
-              },
-              "diluted_earnings_per_share": {
-                "value": 0.78,
-                "unit": "USD/shares",
-                "label": "EarningsPerShareDiluted",
-                "sources": [
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "start_date": "2024-07-29",
-                    "end_date": "2024-10-27",
-                    "tag": "EarningsPerShareDiluted",
-                    "value": 0.78,
-                    "unit": "USD/shares",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  }
-                ]
-              }
-            },
-            "balance_sheet": {
-              "equity": {
-                "value": 65899000000,
-                "unit": "USD",
-                "label": "StockholdersEquity",
-                "sources": [
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "end_date": "2024-10-27",
-                    "tag": "StockholdersEquity",
-                    "value": 65899000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  }
-                ]
-              },
-              "liabilities": {
-                "value": 30114000000,
-                "unit": "USD",
-                "label": "Liabilities",
-                "sources": [
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "end_date": "2024-10-27",
-                    "tag": "Liabilities",
-                    "value": 30114000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  }
-                ]
-              }
-            },
-            "cash_flow_statement": {
-              "operating_cash_flow": {
-                "value": 17627000000,
-                "unit": "USD",
-                "label": "NetCashProvidedByUsedInOperatingActivities",
-                "calculation": "difference",
-                "sources": [
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "start_date": "2024-01-29",
-                    "end_date": "2024-10-27",
-                    "tag": "NetCashProvidedByUsedInOperatingActivities",
-                    "value": 47460000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  },
-                  {
-                    "accession": "0001045810-24-000264",
-                    "form": "10-Q",
-                    "filing_date": "2024-08-28",
-                    "start_date": "2024-01-29",
-                    "end_date": "2024-07-28",
-                    "tag": "NetCashProvidedByUsedInOperatingActivities",
-                    "value": 29833000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/0001045810-24-000264-index.html",
-                    "revised": false
-                  }
-                ]
-              },
-              "capital_expenditures": {
-                "value": 813000000,
-                "unit": "USD",
-                "label": "PaymentsToAcquireProductiveAssets",
-                "basis": "productive_assets",
-                "calculation": "difference",
-                "sources": [
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "start_date": "2024-01-29",
-                    "end_date": "2024-10-27",
-                    "tag": "PaymentsToAcquireProductiveAssets",
-                    "value": 2159000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  },
-                  {
-                    "accession": "0001045810-24-000264",
-                    "form": "10-Q",
-                    "filing_date": "2024-08-28",
-                    "start_date": "2024-01-29",
-                    "end_date": "2024-07-28",
-                    "tag": "PaymentsToAcquireProductiveAssets",
-                    "value": 1346000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/0001045810-24-000264-index.html",
-                    "revised": false
-                  }
-                ]
-              },
-              "free_cash_flow": {
-                "value": 16814000000,
-                "unit": "USD",
-                "basis": "productive_assets",
-                "calculation": "ocf_minus_capex",
-                "sources": [
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "start_date": "2024-01-29",
-                    "end_date": "2024-10-27",
-                    "tag": "NetCashProvidedByUsedInOperatingActivities",
-                    "value": 47460000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  },
-                  {
-                    "accession": "0001045810-24-000264",
-                    "form": "10-Q",
-                    "filing_date": "2024-08-28",
-                    "start_date": "2024-01-29",
-                    "end_date": "2024-07-28",
-                    "tag": "NetCashProvidedByUsedInOperatingActivities",
-                    "value": 29833000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/0001045810-24-000264-index.html",
-                    "revised": false
-                  },
-                  {
-                    "accession": "0001045810-24-000316",
-                    "form": "10-Q",
-                    "filing_date": "2024-11-20",
-                    "start_date": "2024-01-29",
-                    "end_date": "2024-10-27",
-                    "tag": "PaymentsToAcquireProductiveAssets",
-                    "value": 2159000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000316/0001045810-24-000316-index.html",
-                    "revised": false
-                  },
-                  {
-                    "accession": "0001045810-24-000264",
-                    "form": "10-Q",
-                    "filing_date": "2024-08-28",
-                    "start_date": "2024-01-29",
-                    "end_date": "2024-07-28",
-                    "tag": "PaymentsToAcquireProductiveAssets",
-                    "value": 1346000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000264/0001045810-24-000264-index.html",
-                    "revised": false
-                  }
-                ]
-              }
-            }
-          }
         }
       ],
       "ttm": [
         {
-          "start_date": "2025-07-28",
-          "end_date": "2026-07-26",
-          "filing_date": "2026-08-26",
+          "start_date": "2025-10-27",
+          "end_date": "2026-10-25",
+          "filing_date": "2026-12-09",
           "fiscal_period": "TTM",
           "accounting_standard": "us-gaap",
           "form": "10-Q",
           "amended": false,
           "calculated": true,
-          "source_filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/0001045810-26-000075-index.html",
+          "source_filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
           "financials": {
             "income_statement": {
               "revenues": {
-                "value": 302969000000,
+                "value": 361807000000,
                 "unit": "USD",
                 "calculation": "sum",
                 "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-07-27",
+                    "end_date": "2026-10-25",
+                    "tag": "Revenues",
+                    "value": 115844000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
                   {
                     "accession": "0001045810-26-000075",
                     "form": "10-Q",
@@ -6348,26 +6360,26 @@
                     "unit": "USD",
                     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
                     "revised": false
-                  },
-                  {
-                    "accession": "0001045810-25-000230",
-                    "form": "10-Q",
-                    "filing_date": "2025-11-19",
-                    "start_date": "2025-07-28",
-                    "end_date": "2025-10-26",
-                    "tag": "Revenues",
-                    "value": 57006000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                    "revised": false
                   }
                 ]
               },
               "operating_income_loss": {
-                "value": 197579000000,
+                "value": 239089000000,
                 "unit": "USD",
                 "calculation": "sum",
                 "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-07-27",
+                    "end_date": "2026-10-25",
+                    "tag": "OperatingIncomeLoss",
+                    "value": 77520000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
                   {
                     "accession": "0001045810-26-000075",
                     "form": "10-Q",
@@ -6415,26 +6427,26 @@
                     "unit": "USD",
                     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
                     "revised": false
-                  },
-                  {
-                    "accession": "0001045810-25-000230",
-                    "form": "10-Q",
-                    "filing_date": "2025-11-19",
-                    "start_date": "2025-07-28",
-                    "end_date": "2025-10-26",
-                    "tag": "OperatingIncomeLoss",
-                    "value": 36010000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                    "revised": false
                   }
                 ]
               },
               "net_income_loss": {
-                "value": 192879000000,
+                "value": 226256000000,
                 "unit": "USD",
                 "calculation": "sum",
                 "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-07-27",
+                    "end_date": "2026-10-25",
+                    "tag": "NetIncomeLoss",
+                    "value": 65287000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
                   {
                     "accession": "0001045810-26-000075",
                     "form": "10-Q",
@@ -6482,18 +6494,6 @@
                     "unit": "USD",
                     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
                     "revised": false
-                  },
-                  {
-                    "accession": "0001045810-25-000230",
-                    "form": "10-Q",
-                    "filing_date": "2025-11-19",
-                    "start_date": "2025-07-28",
-                    "end_date": "2025-10-26",
-                    "tag": "NetIncomeLoss",
-                    "value": 31910000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                    "revised": false
                   }
                 ]
               }
@@ -6501,10 +6501,22 @@
             "balance_sheet": {},
             "cash_flow_statement": {
               "operating_cash_flow": {
-                "value": 134360000000,
+                "value": 158863000000,
                 "unit": "USD",
                 "calculation": "sum",
                 "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-10-25",
+                    "tag": "NetCashProvidedByUsedInOperatingActivities",
+                    "value": 122675000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
                   {
                     "accession": "0001045810-26-000075",
                     "form": "10-Q",
@@ -6551,28 +6563,28 @@
                     "value": 66530000000,
                     "unit": "USD",
                     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                    "revised": false
-                  },
-                  {
-                    "accession": "0001045810-25-000209",
-                    "form": "10-Q",
-                    "filing_date": "2025-08-27",
-                    "start_date": "2025-01-27",
-                    "end_date": "2025-07-27",
-                    "tag": "NetCashProvidedByUsedInOperatingActivities",
-                    "value": 42779000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html",
                     "revised": false
                   }
                 ]
               },
               "capital_expenditures": {
-                "value": 7354000000,
+                "value": 10140000000,
                 "unit": "USD",
                 "basis": "productive_assets",
                 "calculation": "sum",
                 "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-10-25",
+                    "tag": "PaymentsToAcquireProductiveAssets",
+                    "value": 8856000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
                   {
                     "accession": "0001045810-26-000075",
                     "form": "10-Q",
@@ -6620,27 +6632,27 @@
                     "unit": "USD",
                     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
                     "revised": false
-                  },
-                  {
-                    "accession": "0001045810-25-000209",
-                    "form": "10-Q",
-                    "filing_date": "2025-08-27",
-                    "start_date": "2025-01-27",
-                    "end_date": "2025-07-27",
-                    "tag": "PaymentsToAcquireProductiveAssets",
-                    "value": 3122000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html",
-                    "revised": false
                   }
                 ]
               },
               "free_cash_flow": {
-                "value": 127006000000,
+                "value": 148723000000,
                 "unit": "USD",
                 "basis": "productive_assets",
                 "calculation": "ocf_minus_capex",
                 "sources": [
+                  {
+                    "accession": "0001045810-26-000101",
+                    "form": "10-Q",
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-10-25",
+                    "tag": "NetCashProvidedByUsedInOperatingActivities",
+                    "value": 122675000000,
+                    "unit": "USD",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
+                    "revised": false
+                  },
                   {
                     "accession": "0001045810-26-000075",
                     "form": "10-Q",
@@ -6690,15 +6702,15 @@
                     "revised": false
                   },
                   {
-                    "accession": "0001045810-25-000209",
+                    "accession": "0001045810-26-000101",
                     "form": "10-Q",
-                    "filing_date": "2025-08-27",
-                    "start_date": "2025-01-27",
-                    "end_date": "2025-07-27",
-                    "tag": "NetCashProvidedByUsedInOperatingActivities",
-                    "value": 42779000000,
+                    "filing_date": "2026-12-09",
+                    "start_date": "2026-01-26",
+                    "end_date": "2026-10-25",
+                    "tag": "PaymentsToAcquireProductiveAssets",
+                    "value": 8856000000,
                     "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html",
+                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.html",
                     "revised": false
                   },
                   {
@@ -6747,18 +6759,6 @@
                     "value": 4758000000,
                     "unit": "USD",
                     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/0001045810-25-000230-index.html",
-                    "revised": false
-                  },
-                  {
-                    "accession": "0001045810-25-000209",
-                    "form": "10-Q",
-                    "filing_date": "2025-08-27",
-                    "start_date": "2025-01-27",
-                    "end_date": "2025-07-27",
-                    "tag": "PaymentsToAcquireProductiveAssets",
-                    "value": 3122000000,
-                    "unit": "USD",
-                    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000209/0001045810-25-000209-index.html",
                     "revised": false
                   }
                 ]
@@ -6770,7 +6770,7 @@
       "source": "SEC EDGAR",
       "cik": "0001045810",
       "company": "NVIDIA CORP",
-      "fetchedAt": 1796827888389,
+      "fetchedAt": 1796881560109,
       "stale": false,
       "status": "ok",
       "tickerSource": "https://www.sec.gov/files/company_tickers.json",
@@ -10013,7 +10013,7 @@
       "source": "SEC EDGAR",
       "cik": "0001874315",
       "company": "Satellogic Inc.",
-      "fetchedAt": 1796827888789,
+      "fetchedAt": 1796881560437,
       "stale": false,
       "status": "ok",
       "tickerSource": "https://www.sec.gov/files/company_tickers.json",
