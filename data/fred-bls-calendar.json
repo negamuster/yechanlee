@@ -1,9 +1,9 @@
 {
   "version": 1,
   "sourceUrl": "https://fred.stlouisfed.org/releases/calendar",
-  "checkedAt": "2026-12-13T21:52:38.422Z",
-  "from": "2026-10-04",
-  "to": "2027-04-22",
+  "checkedAt": "2026-12-14T14:25:32.510Z",
+  "from": "2026-10-05",
+  "to": "2027-04-23",
   "releaseIds": [
     10,
     11,
