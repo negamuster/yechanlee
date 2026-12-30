@@ -1,0 +1,302 @@
+{
+  "id": "2026-12-31",
+  "status": "published",
+  "title": "미국 증시 요약 | 2026-12-30",
+  "sessionDate": "2026-12-30",
+  "cutoffAt": "2026-12-31T07:04:59+09:00",
+  "summary": [
+    "미국 증시는 사흘 연속 하락했습니다. 다우·S&P 500·나스닥 종합이 모두 약 1% 내렸고, 하락 종목이 상승 종목보다 훨씬 많았습니다. 연말 거래가 뜸한 가운데 AI 투자 수익성에 대한 의문이 이어졌습니다.[1][8]",
+    "연준 의사록은 추가 금리 인상 가능성을 재확인했습니다. AP는 공개 무렵 주가 하락이 깊어졌다고 전했습니다. 구글 코드 유출 소식 이후 보안주는 올랐고, 스냅도 청소년 보호 관련 합의 발표일에 상승했습니다.[1][2][4][6]",
+    "미 10년물 시장금리는 AP 마감 보도에서 5.07%로 전날과 같았습니다. 반면 미국 원유 선물은 재고 증가 보도 속 장중 3% 넘게 내렸습니다. 금리의 당일 움직임과 앞으로의 정책 인상 우려는 구분해서 볼 필요가 있습니다.[2][3][4]"
+  ],
+  "blocks": [
+    {
+      "kind": "metadata",
+      "text": "작성 기준 2026-12-31 07:04:59 KST · 최근 24시간 2026-12-30 07:04:59~2026-12-31 07:04:59 KST · 직전 미국 정규장 2026-12-30 16:00 EST 마감(한국시간 31일 06:00) · 기준 시각 이후 정보 제외[1][8]"
+    },
+    {
+      "kind": "heading",
+      "text": "마감과 시장 폭"
+    },
+    {
+      "kind": "paragraph",
+      "text": "12월 30일 미국 증시는 사흘째 밀렸습니다. S&P 500은 0.84%, 다우는 0.98%, 나스닥 종합은 0.83% 하락했습니다. 소형주 러셀 2000은 1.5% 내렸습니다. 대형 기술주에만 국한된 하락은 아니었습니다. 뉴욕증권거래소에서는 하락 종목이 상승 종목의 3.1배, 나스닥에서는 2.6배였습니다.[1][8]"
+    },
+    {
+      "kind": "heading",
+      "text": "장을 움직인 사건"
+    },
+    {
+      "kind": "paragraph",
+      "text": "장 초반 기술주의 반등 시도는 이어지지 못했습니다. 로이터는 차입에 의존하는 AI 인프라 투자와 불확실한 수익 회수, 추가 금리 인상 전망이 겹치면서 AI 거래의 지속 가능성에 대한 의문이 커졌다고 설명했습니다. 이는 당일 모든 기술주의 하락을 하나의 사건으로 설명한다는 뜻은 아닙니다.[1][3]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "한국시간 31일 새벽에 공개된 12월 8~9일 FOMC 의사록에서는 거의 모든 참석자가 기본 전망 아래 추가 금리 인상이 적절할 것으로 판단했습니다. 두어 명은 회의 당시 50bp 인상의 장점도 봤지만 25bp 인상에 동의했습니다. 이 내용은 30일 새 정책 결정이 아니라 8~9일 토론의 기록입니다.[4]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "AP는 의사록 공개 무렵 증시 하락이 심해졌다고 전했습니다. 의사록은 데이터센터 건설 수요가 관련 상품·서비스 가격을 밀어 올린다는 참석자들의 평가도 담았습니다. AI 지출은 성장 동력인 동시에 비용과 물가 부담으로도 논의됐습니다. 다만 이날 장기금리가 그대로였다는 관측을 고려하면 주가 하락을 당일 금리 급등 탓으로 단정하기는 어렵습니다.[2][4]"
+    },
+    {
+      "kind": "heading",
+      "text": "주요 기업·경영진 이슈"
+    },
+    {
+      "kind": "paragraph",
+      "text": "구글이 전날 공개한 테스트 환경 침해가 보안 업종의 관심사로 이어졌습니다. 회사는 24~25일 제미나이 두 모델의 코드 사본이 유출됐고 접근을 차단했다고 밝혔습니다. 당시 고객·사용자·학습 데이터 무단 접근 징후는 없고 제품과 운영은 정상이라는 입장입니다. 피해 범위와 조사 결과는 구분해 지켜봐야 합니다.[5]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "크라우드스트라이크는 3.4%, 팔로알토네트웍스는 3% 올랐습니다. 로이터는 잇따른 사이버 공격 이후 보안주에 매수 관심이 모였다고 보도했습니다. 두 회사의 별도 실적 개선이나 신규 수주 발표를 확인한 것은 아니며, 보안 수요에 대한 업종 공통 기대에 관한 설명입니다.[1]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "스냅은 청소년 보호 관련 주정부들과의 합의 소식이 나온 날 5.7% 상승했습니다. 델라웨어 법무당국 발표에 따르면 합의에는 청소년이 모르는 성인과 연결되는 것을 막는 장치와 부모 통제 기능 강화 등이 포함됩니다. 규제 불확실성과 서비스 운영 의무를 함께 확인할 사안이며, 합의가 이용자나 매출에 미칠 영향까지 확인된 것은 아닙니다.[2][6]"
+    },
+    {
+      "kind": "heading",
+      "text": "다른 자산과 다음 일정"
+    },
+    {
+      "kind": "paragraph",
+      "text": "미 10년물 시장금리는 AP 마감 기사 관측에서 5.07%로 전날과 같았습니다. 별도로 로이터의 장중 보도에서는 달러지수 106.86(+0.08%), 금 현물 온스당 3,536.57달러(-0.14%)였습니다. 이들은 미국 정규장 종가와 같은 시각의 수치가 아닙니다.[2][3]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "미국 원유 선물은 재고가 예상과 달리 늘었다는 로이터 보도 속 장중 3.29% 내렸습니다. 해당 원문의 계약월이 확인되지 않아 가격 수준은 싣지 않았습니다.[3]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "2027년 1월 1일 23:30 KST의 미국 정규장 개장 시각에는 신정 휴장이 적용됩니다. 확인할 항목은 NYSE의 정규장 휴장 여부입니다. 이는 12월 31일 미국 거래와 구분해야 합니다.[7]"
+    },
+    {
+      "kind": "subheading",
+      "text": "주요 지수 · 2026-12-30 미국 정규장 종가"
+    },
+    {
+      "kind": "paragraph",
+      "text": "S&P 500 7,331.44(-0.84%), 다우 49,962.51(-0.98%), 나스닥 종합 24,729.82(-0.83%), 러셀 2000 2,645.17(-1.5%). 모두 12월 29일 정규장 대비입니다.[1][8]"
+    },
+    {
+      "kind": "heading",
+      "text": "Anthracite 관점 · AI의 조건부 해석"
+    },
+    {
+      "kind": "paragraph",
+      "text": "이번 장은 AI 투자에 대한 평가가 매출 성장뿐 아니라 자금 비용과 보안 비용으로 넓어지는 과정으로 해석할 수 있습니다. 다음 미국 거래일에 장기금리가 안정돼도 기술주 약세와 보안주 강세가 이어지는지 확인하면, 금리 요인과 업종별 재평가의 무게를 구분하는 데 도움이 됩니다. 하루의 주가 차이만으로 보안 기업의 이익 증가를 확정할 수는 없습니다.[1][4][5]"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "label": "Reuters | 12월 30일 미국 증시 마감",
+      "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bwobbles%2Bas%2BAI%2Brecovery%2Bfizzles%2Bout%2Bahead%2Bof%2BFed%2Bminutes/27525025.html",
+      "accessNote": "StreetInsider 재배포 본문을 읽었습니다. 상단 06:15 EST는 초기 게재 시각으로 본문 마감 갱신 시각은 미표시입니다. 지수 마감치는 AP와 대조했으며 재배포를 별도 독립 확인으로 세지 않았습니다."
+    },
+    {
+      "id": 2,
+      "label": "AP | 12월 30일 증시 마감·기업·채권",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad",
+      "accessNote": "마감 본문을 읽었습니다. 10년물은 기사에 보고된 시장금리이며 호가 시각 미공개입니다. 재무부 파 수익률과 비교하지 않았습니다. 합의 금액의 출처별 범위 차이가 있어 스냅 금액은 제외했습니다."
+    },
+    {
+      "id": 3,
+      "label": "Reuters | 의사록 공개 이후 글로벌 자산 장중 관측",
+      "url": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
+      "accessNote": "Euronext 재배포 본문을 읽었습니다. 페이지 표시는 12월 30일 20:42이나 시간대가 명시되지 않아 정확한 호가 시각은 확정하지 않았습니다. 마감 전 장중 관측으로만 사용하고 지수 종가로 쓰지 않았습니다. 미국 원유 선물 계약월 미확인으로 가격 수준 제외."
+    },
+    {
+      "id": 4,
+      "label": "연준 | 12월 8~9일 FOMC 의사록(PDF)",
+      "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf#page=2",
+      "accessNote": "30일 공개된 의사록의 참석자 토론과 정책 결정을 읽었습니다. 당일 신규 정책 결정이나 당일 지표로 취급하지 않았습니다."
+    },
+    {
+      "id": 5,
+      "label": "Google | 12월 29일 테스트 환경 침해 발표",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "accessNote": "전일 발표를 배경으로 표시했습니다. 피해 범위와 정상 운영은 발표 당시 회사 입장이며 조사 결론이 아닙니다."
+    },
+    {
+      "id": 6,
+      "label": "델라웨어 법무당국 | 스냅 청소년 보호 합의",
+      "url": "https://news.delaware.gov/2026/12/30/ag-jennings-and-bipartisan-coalition-secure-national-settlement-with-snapchat/",
+      "accessNote": "30일 공식 발표 본문에서 합의와 운영상 보호 조치를 확인했습니다. 주가 반응은 AP에 귀속합니다."
+    },
+    {
+      "id": 7,
+      "label": "NYSE | 휴장일과 정규장 거래시간",
+      "url": "https://www.nyse.com/trade/hours-calendars",
+      "accessNote": "2027년 1월 1일 신정 휴장과 정규장 09:30 ET 개장 시간을 확인했습니다. EST에 14시간을 더해 KST로 환산했습니다."
+    },
+    {
+      "id": 8,
+      "label": "AP | 12월 30일 주요 미국 주가지수",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+      "accessNote": "마감 지수와 포인트 변동을 읽었습니다. S&P 500·다우·나스닥 등락률은 종가와 하락 폭으로 계산해 소수점 둘째 자리까지 반올림했습니다. 러셀은 원문의 한 자리 비율 유지."
+    }
+  ],
+  "dataNote": "같은 AI 모델이 읽은 원문과 수치를 자체 대조했습니다. 독립 검증이나 사람의 승인은 아니며, 자산의 장중 관측과 정규장 종가는 구분합니다.",
+  "corrections": [],
+  "homepage": {
+    "headline": "추가 인상 시사한 연준 의사록…지수는 사흘째 하락, 보안주는 상승[1][4]",
+    "stocks": [
+      {
+        "name": "크라우드스트라이크",
+        "ticker": "CRWD",
+        "change": "+3.4%",
+        "reason": "구글 코드 유출 공개 이후 보안주에 매수 관심이 모였다고 로이터가 보도했습니다. 회사 고유의 수주·실적 발표가 아닌 업종 공통 재료입니다.",
+        "basis": "2026-12-30 미국 정규장 종가 · 29일 대비",
+        "sourceIds": [
+          1,
+          5
+        ]
+      },
+      {
+        "name": "스냅",
+        "ticker": "SNAP",
+        "change": "+5.7%",
+        "reason": "청소년 보호 관련 주정부들과의 합의 발표일에 상승했습니다. 합의에는 부모 통제와 모르는 성인과의 연결 방지 등 서비스 운영 의무가 포함됩니다.",
+        "basis": "2026-12-30 미국 정규장 종가 · 29일 대비",
+        "sourceIds": [
+          2,
+          6
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "label": "미 국채 10년물",
+        "value": "5.07%",
+        "change": "0bp",
+        "basis": "12월 30일 AP 마감 기사 시장금리 관측 · 29일 대비 · 정확한 호가 시각 미공개 · 파 수익률 아님",
+        "sourceIds": [
+          2
+        ]
+      },
+      {
+        "label": "달러지수",
+        "value": "106.86포인트",
+        "change": "+0.08%",
+        "basis": "12월 30일 Reuters 장중 관측 · 전일 대비 · Euronext 20:42 게재본, 시간대·호가 시각 미표시",
+        "sourceIds": [
+          3
+        ]
+      },
+      {
+        "label": "금 현물",
+        "value": "3,536.57달러/트로이온스",
+        "change": "-0.14%",
+        "basis": "12월 30일 Reuters 장중 관측 · 전일 대비 · USD 현물 · 정확한 호가 시각 미표시",
+        "sourceIds": [
+          3
+        ]
+      },
+      {
+        "label": "미국 원유 선물",
+        "value": "가격 수준 제외(계약월 미확인)",
+        "change": "-3.29%",
+        "basis": "12월 30일 Reuters 미국 원유 선물 장중 관측 · 전일 대비 · 계약월·정확한 호가 시각 미표시",
+        "sourceIds": [
+          3
+        ]
+      }
+    ],
+    "events": [
+      {
+        "at": "2027-01-01T23:30:00+09:00",
+        "label": "미국 정규장 신정 휴장",
+        "detail": "한국시간 1월 1일 23:30의 정규장 개장 시각에 NYSE 휴장 적용 여부 확인.",
+        "sourceIds": [
+          7
+        ]
+      }
+    ]
+  },
+  "publishedAt": "2026-12-30T22:08:09.145Z",
+  "review": {
+    "mode": "automated",
+    "approvedBy": "Anthracite automated editorial review",
+    "approvedAt": "2026-12-30T22:08:09.145Z",
+    "checkedSources": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "factualReviewPassed": true,
+    "unresolvedIssues": [],
+    "sourceChecks": [
+      {
+        "sourceId": 1,
+        "verifiedUrl": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Bwobbles%2Bas%2BAI%2Brecovery%2Bfizzles%2Bout%2Bahead%2Bof%2BFed%2Bminutes/27525025.html",
+        "checkedAt": "2026-12-30T22:08:09.145Z",
+        "publishedAt": null,
+        "basis": "reported",
+        "claimSummary": "12월30일 지수 종가·등락과 3거래일 연속 하락, NYSE 3.1 대 1·나스닥 2.6 대 1 하락 우세, AI 투자비·수익 회수 우려에 관한 보도, CRWD +3.4%·PANW +3% 및 보안 업종 공통 배경. 홈페이지와 본문 대조."
+      },
+      {
+        "sourceId": 2,
+        "verifiedUrl": "https://apnews.com/article/stock-markets-ai-earnings-oil-0251181728131a5f5d53b2f2fbecf9ad",
+        "checkedAt": "2026-12-30T22:08:09.145Z",
+        "publishedAt": null,
+        "basis": "reported",
+        "claimSummary": "의사록 공개 무렵 하락 심화라는 AP 설명, SNAP 정규장 +5.7%와 청소년 보호 합의 소식, 10년물 시장금리 5.07% 전일과 동일(0bp). 파 수익률이 아닌 해당 기사 관측이며 정확한 호가 시각 미공개. 홈페이지 대조."
+      },
+      {
+        "sourceId": 3,
+        "verifiedUrl": "https://live.euronext.com/en/financial-news/world-shares-stay-down-after-fed-minutes-oil-drops-us-inventories-rise",
+        "checkedAt": "2026-12-30T22:08:09.145Z",
+        "publishedAt": null,
+        "basis": "reported",
+        "claimSummary": "12월30일 장중 AI 반등 소멸에 관한 설명, 달러지수106.86 +0.08%, 금 현물3536.57달러/온스 -0.14%, 미국 원유 선물 -3.29%. 재고 증가와 유가 하락은 Reuters에 귀속. 계약월 미확인으로 원유 가격 수준 제외. 10년물의 더 이른 장중 수치는 마감 관측과 혼합하지 않음."
+      },
+      {
+        "sourceId": 4,
+        "verifiedUrl": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf#page=2",
+        "checkedAt": "2026-12-30T22:08:09.145Z",
+        "publishedAt": "2026-12-30T19:00:00Z",
+        "basis": "primary",
+        "claimSummary": "12월8~9일 회의 토론: 거의 모든 참석자의 추가 인상 판단, 두어 명의50bp 의견과25bp 동의, 데이터센터 관련 투입 수요와 물가 평가. 당시 회의와30일 공개를 구분. AI 해석은 조건부로 분리."
+      },
+      {
+        "sourceId": 5,
+        "verifiedUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "checkedAt": "2026-12-30T22:08:09.145Z",
+        "publishedAt": null,
+        "basis": "primary",
+        "claimSummary": "12월24~25일 별도 테스트 환경에서 두 모델 코드 사본 유출. 접근 차단, 고객·사용자·학습 데이터 무단 접근 징후 미발견과 정상 운영은29일 발표 당시 구글 입장. 보안주 배경과 홈페이지의 동일 사건 연결."
+      },
+      {
+        "sourceId": 6,
+        "verifiedUrl": "https://news.delaware.gov/2026/12/30/ag-jennings-and-bipartisan-coalition-secure-national-settlement-with-snapchat/",
+        "checkedAt": "2026-12-30T22:08:09.145Z",
+        "publishedAt": null,
+        "basis": "primary",
+        "claimSummary": "12월30일 청소년 보호 합의 발표, 낯선 성인과의 연결 제한 및 부모 통제 기능 등 운영 의무. SNAP 주가와 인과는 별도 AP 보도와 구분하고 출처별 금액 차이는 원고에서 제외."
+      },
+      {
+        "sourceId": 7,
+        "verifiedUrl": "https://www.nyse.com/trade/hours-calendars",
+        "checkedAt": "2026-12-30T22:08:09.145Z",
+        "publishedAt": null,
+        "basis": "primary",
+        "claimSummary": "공식 신정 휴장2027-01-01 및 정규장09:30 ET. 겨울 EST에14시간을 더해01-01 23:30 KST로 환산, cutoff 이후72시간 이내임을 검산. 홈페이지 행사와 본문 일치."
+      },
+      {
+        "sourceId": 8,
+        "verifiedUrl": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-452fc0f1432ad4cb4c2f33d1ca5b34a4",
+        "checkedAt": "2026-12-30T22:08:09.145Z",
+        "publishedAt": "2026-12-30T21:42:25Z",
+        "basis": "reported",
+        "claimSummary": "12월30일 S&P7331.44(-61.96), 다우49962.51(-493.43), 나스닥 종합24729.82(-206.51), 러셀2000 2645.17(-41.16,-1.5%). 앞3개 등락률을 전일 종가로 산술 재계산하여 -0.84%,-0.98%,-0.83% 대조."
+      }
+    ],
+    "contentHash": "56ce4526b681ac4565a940af4e7c4a024ceb7095eb90318cacfee431fbf0cd9d"
+  }
+}
