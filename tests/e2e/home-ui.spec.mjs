@@ -482,7 +482,7 @@ test('header clocks stay centered without covering navigation and the market str
   async function checkInstagram(contact) {
     const link = contact.getByRole('link', { name: /Instagram/ })
     await expect(link).toBeVisible()
-    await expect(link).toHaveAttribute('href', 'https://www.instagram.com/anthracite_investing/')
+    await expect(link).toHaveAttribute('href', 'https://www.instagram.com/raku_research/')
     await expect(link).toHaveAttribute('target', '_blank')
     await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
   }
