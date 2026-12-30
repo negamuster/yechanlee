@@ -14,7 +14,7 @@ test('share metadata is available in the original HTML without client-side JavaS
   }
   assert.equal(og('og:type'),'website')
   assert.equal($('title').text(), 'RAKU RESEARCH')
-  assert.equal(og('og:image'), 'https://yechanlee.vercel.app/raku-social-v1.png')
+  assert.equal(og('og:image'), 'https://yechanlee.vercel.app/raku-social-v2.png')
   assert.equal(og('og:image:secure_url'), og('og:image'))
   assert.match(og('og:image:alt'), /RAKU RESEARCH/)
   assert.match(og('og:title'), /^RAKU RESEARCH /)
@@ -38,4 +38,14 @@ test('large-image cards use the same branded asset and descriptive alt text', ()
   assert.equal(twitter('twitter:image:alt'),og('og:image:alt'))
   assert.equal(twitter('twitter:title'),og('og:title'))
   assert.equal(twitter('twitter:description'),og('og:description'))
+})
+
+test('the header and share card use black lettering on their original backgrounds', () => {
+  for (const [asset, background] of [['raku-logo.svg', '#FFFFFF'], ['raku-social.svg', '#F7F9FC']]) {
+    const svg = load(readFileSync(new URL('public/'+asset, root), 'utf8'), { xml: true })
+    assert.equal(svg('rect').attr('fill'), background)
+    for (const word of ['RAKU', 'RESEARCH']) {
+      assert.equal(svg('g[aria-label="'+word+'"]').attr('fill'), '#000000')
+    }
+  }
 })
