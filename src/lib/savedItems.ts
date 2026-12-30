@@ -39,6 +39,7 @@ export function updateSaved(storage: Pick<Storage, 'getItem' | 'setItem'>, chang
 
 
 export function exportSaved(items: SavedItems, now = new Date()) {
+  // Keep the backup format identifier stable for existing exports and older clients.
   const backup = { app: 'Anthracite', backupVersion: 3, exportedAt: now.toISOString(), data: parseSaved(JSON.stringify(items)) }
   const readable = JSON.stringify(backup, null, 2)
   return new TextEncoder().encode(readable).length <= 5 * 1024 * 1024 ? readable : JSON.stringify(backup)
@@ -47,7 +48,7 @@ export function importSaved(raw: string): SavedItems {
   if (new TextEncoder().encode(raw).length > 5 * 1024 * 1024) throw new Error('백업 파일은 5MB 이하만 불러올 수 있습니다.')
   let backup
   try { backup = JSON.parse(raw.replace(/^\uFEFF/, '')) } catch { throw new Error('JSON 백업 파일을 읽을 수 없습니다.') }
-  if (backup?.app !== 'Anthracite' || ![1, 2, 3].includes(backup.backupVersion) || backup.data?.version !== 1 || !Array.isArray(backup.data.stocks) || !Array.isArray(backup.data.articles)) throw new Error('지원되는 Anthracite 백업 파일이 아닙니다.')
+  if (backup?.app !== 'Anthracite' || ![1, 2, 3].includes(backup.backupVersion) || backup.data?.version !== 1 || !Array.isArray(backup.data.stocks) || !Array.isArray(backup.data.articles)) throw new Error('지원되는 RAKU 백업 파일이 아닙니다.')
   const data = backup.data
   if (data.stocks.length > 200 || data.articles.length > 500) throw new Error('백업의 항목 수가 저장 한도를 초과합니다.')
   // Reject a damaged file as a whole rather than silently dropping records.

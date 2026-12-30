@@ -1,4 +1,4 @@
-# Anthracite
+# RAKU RESEARCH
 
 뉴스·시장 지표·경제 일정·종목 자료·13F·Daily Briefing을 모아 보고, 투자 노트와 근거 자료를 브라우저에 저장하는 개인 금융 웹사이트입니다.
 

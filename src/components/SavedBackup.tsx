@@ -51,7 +51,7 @@ export default function SavedBackup() {
       const blob = new Blob([serialized], { type: 'application/json;charset=utf-8' })
       const url = URL.createObjectURL(blob)
       const anchor = document.createElement('a')
-      anchor.href = url; anchor.download = `anthracite-backup-${new Date().toISOString().replace(/[:.]/g, '-')}.json`
+      anchor.href = url; anchor.download = `raku-backup-${new Date().toISOString().replace(/[:.]/g, '-')}.json`
       document.body.append(anchor)
       try { anchor.click() } finally { anchor.remove(); window.setTimeout(() => URL.revokeObjectURL(url), 1000) }
       setMessage('백업 다운로드를 요청했습니다. 브라우저의 다운로드 목록을 확인해 주세요.')

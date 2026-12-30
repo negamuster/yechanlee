@@ -63,6 +63,6 @@ export default function Home() {
         </aside>
       </>}
     </main>
-    <footer className="home-footer">Anthracite © 2026</footer>
+    <footer className="home-footer">RAKU RESEARCH © 2026</footer>
   </div>
 }

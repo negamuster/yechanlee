@@ -67,6 +67,18 @@
     {
       "source": "/stock/:ticker",
       "destination": "/index.html"
+    },
+    {
+      "source": "/anthracite-social-v1.png",
+      "destination": "/raku-social-v1.png"
+    },
+    {
+      "source": "/anthracite-social-v2.png",
+      "destination": "/raku-social-v1.png"
+    },
+    {
+      "source": "/anthracite-social.svg",
+      "destination": "/raku-social.svg"
     }
   ]
 }

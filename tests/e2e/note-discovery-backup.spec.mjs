@@ -88,7 +88,7 @@ test('backup status follows the requested payload across reload and same-count p
   const before = await stored(page)
   await page.getByText('백업 · 다른 기기로 옮기기', { exact: true }).click()
   await page.locator('.saved-backup input[type=file]').setInputFiles({ name: 'invalid.json', mimeType: 'application/json', buffer: Buffer.from('{}') })
-  await expect(page.locator('.saved-backup [role=alert]')).toContainText('지원되는 Anthracite 백업 파일이 아닙니다.')
+  await expect(page.locator('.saved-backup [role=alert]')).toContainText('지원되는 RAKU 백업 파일이 아닙니다.')
   expect(await stored(page)).toEqual(before)
   expect(await page.evaluate(key => localStorage.getItem(key), statusKey)).toBe(receipt)
 })

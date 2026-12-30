@@ -7,7 +7,7 @@ function fold(line: string) {
   lines.push(part); return lines.join('\r\n')
 }
 export function exportCalendar(events: ExportEvent[], now = new Date()) {
-  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Anthracite//Market Calendar//KO', 'CALSCALE:GREGORIAN']
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//RAKU RESEARCH//Market Calendar//KO', 'CALSCALE:GREGORIAN']
   for (const event of events) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(event.date) || !Number.isFinite(Date.parse(event.date)) || new Date(event.date).toISOString().slice(0, 10) !== event.date) throw new Error('Invalid event date')
     const timed = !!event.startAt && Number.isFinite(Date.parse(event.startAt))

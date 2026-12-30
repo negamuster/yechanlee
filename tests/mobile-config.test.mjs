@@ -15,6 +15,11 @@ test('install metadata references real, correctly sized icons and valid shortcut
   const html = readFileSync(new URL('index.html', root), 'utf8')
   assert.ok(html.includes('href="/manifest.webmanifest"'))
   assert.ok(html.includes('href="/app-icon-180.png"'))
+  assert.equal(manifest.name, 'RAKU RESEARCH')
+  assert.equal(manifest.short_name, 'RAKU')
+  assert.equal(manifest.background_color, '#F3EEE8')
+  assert.equal(manifest.theme_color, '#F3EEE8')
+  assert.ok(html.includes('href="/favicon.svg"'))
   assert.equal(manifest.start_url, '/')
   assert.equal(manifest.display, 'standalone')
   for (const icon of manifest.icons) {
