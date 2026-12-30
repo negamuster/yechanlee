@@ -479,6 +479,13 @@ test('header clocks stay centered without covering navigation and the market str
     metrics.push({ width, path, ...layout })
     if ([2048, 1440, 1101, 768, 320].includes(width)) await page.screenshot({ path: testInfo.outputPath(`home-ui-header-${width}.png`) })
   }
+  async function checkInstagram(contact) {
+    const link = contact.getByRole('link', { name: /Instagram/ })
+    await expect(link).toBeVisible()
+    await expect(link).toHaveAttribute('href', 'https://www.instagram.com/anthracite_investing/')
+    await expect(link).toHaveAttribute('target', '_blank')
+    await expect(link).toHaveAttribute('rel', 'noopener noreferrer')
+  }
   if (!isMobile) {
     await page.setViewportSize({ width: 1440, height: 700 })
     await page.getByRole('button', { name: '통합 검색·빠른 이동', exact: true }).press('Tab')
@@ -491,11 +498,13 @@ test('header clocks stay centered without covering navigation and the market str
     await expect(profile).toBeInViewport()
     await expect(profile).toHaveText('Personal Profile ↗')
     await expect(profile).toHaveAttribute('href', 'https://negamuster.github.io/')
+    await checkInstagram(page.locator('#site-contact-links'))
     await profile.press('Escape')
     await expect(page.locator('#site-contact-links')).toHaveCount(0)
   }
   await page.goto('/more')
   const contact = page.getByRole('region', { name: 'Contact', exact: true })
+  await checkInstagram(contact)
   await expect(contact.getByRole('link', { name: /Personal Profile/ })).toHaveAttribute('href', 'https://negamuster.github.io/')
   await writeFile(testInfo.outputPath('home-ui-header-metrics.json'), JSON.stringify(metrics, null, 2))
   expect(state.pageErrors).toEqual([])

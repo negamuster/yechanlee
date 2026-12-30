@@ -11,6 +11,11 @@ export const toolLinks = [
   { to: '/form13f', label: '기관 포트폴리오 · 13F' },
   { to: '/simulator', label: '자산 시뮬레이터' },
 ]
+export const contactLinks = [
+  { href: 'https://negamuster.github.io/', label: 'Personal Profile' },
+  { href: 'https://www.linkedin.com/in/yechanlee030102', label: 'LinkedIn' },
+  { href: 'https://www.instagram.com/anthracite_investing/', label: 'Instagram' },
+]
 export const desktopLinks = [{ to: '/', label: '홈' }, ...marketLinks, ...toolLinks, { to: '/saved', label: '저장한 항목' }]
 
 // Detail screens retain their parent destination without selecting multiple links.
