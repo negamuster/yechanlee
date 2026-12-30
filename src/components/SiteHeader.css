@@ -1,7 +1,8 @@
-.site-header { position: sticky; top: 0; z-index: 70; background: #fff; color: var(--ui-text); border-bottom: 1px solid var(--ui-border); font-family: var(--font-ui); }
+.site-header { position: sticky; top: 0; z-index: 70; background: #F3EEE8; color: var(--ui-text); border-bottom: 1px solid var(--ui-border); font-family: var(--font-ui); }
 .site-header-shell { max-width: 1840px; margin: auto; padding: 6px var(--ui-page-gutter) 0; display: grid; grid-template-columns: auto minmax(180px, 1fr) auto auto; column-gap: var(--ui-space-lg); align-items: center; }
 .site-header-top { display: contents; }
-.site-brand { grid-column: 1; grid-row: 1; font-family: 'Times New Roman', serif; font-size: 22px; line-height: 1.2; font-weight: 600; text-decoration: none; color: inherit; white-space: nowrap; }
+.site-brand { grid-column: 1; grid-row: 1; display: flex; align-items: center; min-height: 44px; }
+.site-brand img { display: block; width: 120px; height: auto; }
 .site-search { grid-column: 2; grid-row: 1; position: relative; display: flex; width: 100%; max-width: 480px; min-width: 0; min-height: var(--ui-control-height); border: 1px solid var(--ui-border); border-radius: var(--ui-radius); background: var(--ui-surface); transition: border-color .15s, box-shadow .15s; }
 .site-search input { min-width: 0; width: 100%; border: 0; padding: 7px 12px; border-radius: var(--ui-radius); background: transparent; font: inherit; font-size: var(--ui-font-body); line-height: 1.4; color: var(--ui-text); }
 .site-search input::placeholder { color: var(--ui-muted); }
@@ -50,7 +51,7 @@
 @media (max-width: 860px) {
   .site-header-shell { display: block; padding-top: 6px; padding-bottom: 6px; }
   .site-header-top { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 6px 10px; }
-  .site-brand { grid-column: 1; grid-row: 1; }
+  .site-brand img { width: 108px; }
   .market-clocks { grid-column: 2; grid-row: 1; justify-self: end; }
   .site-contact { grid-column: 3; grid-row: 1; }
   .site-menu-toggle { grid-column: 4; grid-row: 1; display: block; min-height: var(--ui-control-height); padding: 6px 8px; border: 1px solid var(--ui-border); border-radius: var(--ui-radius); background: #fff; color: var(--ui-text); font: inherit; font-size: var(--ui-font-control); cursor: pointer; }
@@ -65,7 +66,7 @@
   .site-header { position: relative; }
   .site-header-top { grid-template-columns: auto minmax(0, 1fr); gap: 4px 8px; }
   .site-header-top .market-clocks { grid-column: 2; }
-  .site-brand { display: flex; align-items: center; min-height: 44px; }
+  .site-brand img { width: clamp(96px, 28vw, 112px); }
   .market-clock { gap: 6px; }
   .market-clock-label { min-width: 26px; font-size: var(--ui-font-caption); }
   .market-clock small, .clock-seconds { display: none; }

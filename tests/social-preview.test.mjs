@@ -13,8 +13,13 @@ test('share metadata is available in the original HTML without client-side JavaS
     assert.ok(og(key)?.trim())
   }
   assert.equal(og('og:type'),'website')
+  assert.equal($('title').text(), 'RAKU RESEARCH')
+  assert.equal(og('og:image'), 'https://yechanlee.vercel.app/raku-social-v1.png')
+  assert.equal(og('og:image:secure_url'), og('og:image'))
+  assert.match(og('og:image:alt'), /RAKU RESEARCH/)
+  assert.match(og('og:title'), /^RAKU RESEARCH /)
   assert.equal(og('og:url'),'https://yechanlee.vercel.app/')
-  assert.equal(og('og:site_name'),'Anthracite')
+  assert.equal(og('og:site_name'),'RAKU RESEARCH')
 })
 test('the public PNG asset matches the dimensions and format declared to crawlers', () => {
   const url=new URL(og('og:image'))

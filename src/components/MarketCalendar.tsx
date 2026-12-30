@@ -89,7 +89,7 @@ export default function MarketCalendar({ full = false }: { full?: boolean }) {
     try {
       const file = exportCalendar([{ ...event, title: language === 'ko' ? koreanTitle(event) : event.title }])
       const url = URL.createObjectURL(new Blob([file], { type: 'text/calendar;charset=utf-8' }))
-      const link = document.createElement('a'); link.href = url; link.download = `anthracite-${event.date}.ics`
+      const link = document.createElement('a'); link.href = url; link.download = `raku-${event.date}.ics`
       document.body.append(link); link.click(); link.remove(); window.setTimeout(() => URL.revokeObjectURL(url), 1000)
       setExportMessage('일정 파일 다운로드를 요청했습니다. 캘린더 앱에서 열어 추가하세요. 가져온 일정은 자동 갱신되지 않습니다.')
     } catch { setExportMessage('일정 파일을 만들지 못했습니다. 다시 시도해 주세요.') }

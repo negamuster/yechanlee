@@ -12,6 +12,6 @@ export default function ToolPage({ title, description, className, children }: {
       </header>
       {children}
     </main>
-    <footer className="tool-footer">Anthracite © 2026</footer>
+    <footer className="tool-footer">RAKU RESEARCH © 2026</footer>
   </div>
 }

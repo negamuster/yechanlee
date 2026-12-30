@@ -1,14 +1,14 @@
 {
   "id": "/",
-  "name": "Anthracite",
-  "short_name": "Anthracite",
+  "name": "RAKU RESEARCH",
+  "short_name": "RAKU",
   "description": "금융 뉴스와 미국 시장, 경제·실적 캘린더",
   "lang": "ko",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "background_color": "#F3EEE8",
+  "theme_color": "#F3EEE8",
   "icons": [
     {
       "src": "/app-icon-192.png",

@@ -168,6 +168,6 @@ export default function Stock() {
           </aside></div>
         </> : null}
     </main>
-    <footer className="stock-footer">Anthracite © 2026</footer>
+    <footer className="stock-footer">RAKU RESEARCH © 2026</footer>
   </>
 }
