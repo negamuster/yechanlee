@@ -14,15 +14,21 @@ test('install metadata references real, correctly sized icons and valid shortcut
   const manifest = JSON.parse(readFileSync(new URL('public/manifest.webmanifest', root), 'utf8'))
   const html = readFileSync(new URL('index.html', root), 'utf8')
   assert.ok(html.includes('href="/manifest.webmanifest"'))
-  assert.ok(html.includes('href="/app-icon-180.png"'))
+  assert.ok(html.includes('href="/app-icon-180.png?v=2"'))
   assert.equal(manifest.name, 'RAKU RESEARCH')
   assert.equal(manifest.short_name, 'RAKU')
-  assert.equal(manifest.background_color, '#F3EEE8')
-  assert.equal(manifest.theme_color, '#F3EEE8')
-  assert.ok(html.includes('href="/favicon.svg"'))
+  assert.equal(manifest.background_color, '#ffffff')
+  assert.equal(manifest.theme_color, '#ffffff')
+  assert.ok(html.includes('href="/raku-icon.png"'))
   assert.equal(manifest.start_url, '/')
   assert.equal(manifest.display, 'standalone')
-  for (const icon of manifest.icons) {
+  assert.ok(html.includes('name="theme-color" content="#ffffff"'))
+  const icons = [
+    ...manifest.icons,
+    { src: '/raku-icon.png', sizes: '1080x1080' },
+    { src: '/app-icon-180.png?v=2', sizes: '180x180' },
+  ]
+  for (const icon of icons) {
     const png = readFileSync(new URL(`public${icon.src}`, root))
     assert.equal(png.subarray(1, 4).toString(), 'PNG')
     assert.equal(`${png.readUInt32BE(16)}x${png.readUInt32BE(20)}`, icon.sizes)

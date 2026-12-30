@@ -70,15 +70,31 @@
     },
     {
       "source": "/anthracite-social-v1.png",
-      "destination": "/raku-social-v1.png"
+      "destination": "/raku-social-v2.png"
     },
     {
       "source": "/anthracite-social-v2.png",
-      "destination": "/raku-social-v1.png"
+      "destination": "/raku-social-v2.png"
     },
     {
       "source": "/anthracite-social.svg",
       "destination": "/raku-social.svg"
+    },
+    {
+      "source": "/raku-social-v1.png",
+      "destination": "/raku-social-v2.png"
+    },
+    {
+      "source": "/app-icon.svg",
+      "destination": "/raku-icon.png"
+    },
+    {
+      "source": "/favicon.svg",
+      "destination": "/raku-icon.png"
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/raku-icon.png"
     }
   ]
 }
