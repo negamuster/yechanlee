@@ -1,19 +1,43 @@
 {
-  "id": "2026-11-16",
+  "id": "2026-12-30",
   "reviewMode": "automated",
-  "title": "미국 증시 요약 | 2026-11-13",
-  "sessionDate": "2026-11-13",
-  "cutoffAt": "2026-11-16T07:00:29+09:00",
-  "publishedAt": "2026-11-15T22:03:27.141Z",
+  "title": "미국 증시 요약 | 2026-12-29",
+  "sessionDate": "2026-12-29",
+  "cutoffAt": "2026-12-30T12:25:38+09:00",
+  "publishedAt": "2026-12-30T03:29:58.151Z",
   "summary": [
-    "미국 일요일에는 정규장이 열리지 않았습니다. 마지막 거래일인 11월 13일에는 반도체 약세 속에 나스닥 종합이 0.91% 내렸고 다우는 0.10% 올랐으며, 미국 10년물 파 수익률은 전일보다 5bp 오른 5.15%였습니다.[1][5][7]",
-    "스콧 베선트 미 재무장관은 엔비디아가 외부에서 새 CEO를 찾아야 한다는 의견을 내고 수출 제한 준수에 대한 설명을 요구했습니다. 회사가 공식 발표한 체제는 콜레트 크레스 CFO가 임시 CEO를 겸임하는 것입니다.[2][3]",
-    "미국의 전국 이륙 중단은 풀렸지만 일요일에도 결항과 지연이 이어졌습니다. 미 교통부는 관제 통신 장애에 관련된 장비를 점검 중이라고 밝혔고, 션 더피 장관은 월요일 완전 정상화를 예상했습니다.[4]"
+    "뉴욕증시에서 S&P 500은 이틀 연속 내렸습니다. 편입 종목의 약 58%가 하락한 가운데 기술주 약세로 나스닥 종합은 0.61% 떨어졌고, 에너지주가 1% 넘게 오르면서 지수 하락 폭을 줄였습니다.[1][2]",
+    "구글은 별도의 테스트 환경에서 제미나이 모델 두 종의 코드 사본이 유출됐다고 밝혔습니다. 고객 데이터에 무단으로 접근한 흔적은 발견하지 못했다는 게 회사 설명입니다. 알파벳 A주는 1.59% 내렸습니다.[3][4]",
+    "미 재무부의 10년물 파 수익률은 전날보다 3bp 오른 5.07%였습니다. 로이터는 차입에 의존하는 AI 투자에 금리 상승이 부담이 됐다고 전했습니다. 한국시간 31일 새벽 4시에는 12월 연준 회의 의사록이 공개됩니다.[1][6][7]"
   ],
   "blocks": [
     {
       "kind": "metadata",
-      "text": "작성 기준 2026-11-16 07:00:29 KST · 최근 24시간 2026-11-15 07:00:29~2026-11-16 07:00:29 KST · 마지막 미국 정규장 2026-11-13 16:00 EST(한국시간 14일 06:00) 마감. 다음 NYSE 정규장은 11월 16일 23:30 KST 개장입니다.[1][7]"
+      "text": "작성 기준 2026-12-30 12:25:38 KST · 최근 24시간 2026-12-29 12:25:38~2026-12-30 12:25:38 KST · 직전 미국 정규장 2026-12-29 16:00 EST 마감(한국시간 30일 06:00)[1][2][8]"
+    },
+    {
+      "kind": "heading",
+      "text": "기술주가 끌어내린 지수, 에너지주는 상승"
+    },
+    {
+      "kind": "paragraph",
+      "text": "12월 29일 미국 증시는 다우가 0.05% 하락하는 데 그친 반면 나스닥 종합은 0.61% 내리며 25,000선을 밑돌았습니다. S&P 500에서는 정보기술 업종이 0.7% 떨어졌습니다. 국제유가가 하락한 날에도 에너지 업종은 1% 넘게 올랐습니다.[1][2]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "하락 종목은 뉴욕증권거래소에서 상승 종목의 1.53배, 나스닥에서 1.63배였습니다. 나스닥에서 52주 신저가를 기록한 종목은 175개로 신고가 종목 50개보다 많았습니다. 미국 거래소 전체 거래량은 140억 6천만 주로 최근 20거래일의 정규장 평균 183억 주를 밑돌았습니다.[1]"
+    },
+    {
+      "kind": "heading",
+      "text": "금리가 오르면서 다시 부각된 AI 투자 비용"
+    },
+    {
+      "kind": "paragraph",
+      "text": "미국 10년물 국채금리는 장중 5.105%까지 올랐습니다. 로이터는 투자자들이 빚을 내서 짓는 AI 인프라가 투자비에 걸맞은 수익을 낼 수 있을지 의문을 제기하고 있다고 전했습니다. 금리가 높은 수준에서 기업이 추가로 자금을 빌리면 이자 부담이 커지고, 같은 투자에서 비용을 회수하려면 더 많은 수익이 필요해집니다.[1]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "미국의 첨단 기술에 대한 중국의 접근을 제한하는 법안도 부담으로 거론됐습니다. 로이터에 따르면 트럼프 대통령은 일요일 이 법안이 서명 없이 발효되도록 두겠다고 밝혔습니다. 29일 마이크론은 4.5%, 브로드컴은 1.5%, 엔비디아는 1.2% 내렸습니다. 세 회사가 각각 받을 구체적인 매출 영향은 이번 보도로 확인하기 어렵습니다.[1]"
     },
     {
       "kind": "heading",
@@ -21,151 +45,141 @@
     },
     {
       "kind": "paragraph",
-      "text": "현지 일요일 베선트 재무장관은 방송 인터뷰에서 엔비디아의 차기 CEO를 외부에서 찾아야 한다는 의견을 밝혔습니다. 이사회와 외부 법률 자문단이 열흘 안에 수출 제한 준수 관행에 관한 질문에 답해야 한다고도 말했습니다. 이는 장관 발언이며 새 수출 규정이나 이사회 인선 결정이 아닙니다.[2]"
+      "text": "구글은 24~25일 독립된 클라우드 테스트 환경에 외부인이 침입해 제미나이 4 하이드로젠과 카본의 코드 사본을 가져갔다고 29일 발표했습니다. 보안팀은 접근을 차단했고 수사기관과 함께 사건을 조사하고 있습니다. 알파벳 A주는 정규장에서 1.59% 하락한 285.55달러에 마감했습니다.[1][3][4]"
     },
     {
       "kind": "paragraph",
-      "text": "엔비디아의 12일 공식 발표에 따르면 크레스 CFO가 임시 CEO를 맡았고, 이사회는 내부와 외부 후보를 모두 검토할 예정입니다. 후속 확인 항목은 이사회의 공식 인선 발표와 수출 제한 준수에 관한 회사 설명입니다. 일요일 발언 뒤 미국 정규장 주가 반응은 아직 관측되지 않았습니다.[2][3][7]"
+      "text": "구글은 발표 당시 모델 변조나 고객·사용자·학습 데이터에 대한 무단 접근 징후를 발견하지 못했고 제품과 서비스가 정상적으로 운영되고 있다고 설명했습니다. 후속 조사에서 다른 모델이나 고객 데이터까지 피해 범위가 넓어지는지가 사업 영향을 판단할 쟁점입니다.[3]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "아이온큐는 8.4% 올랐습니다. 전날 S&P 다우존스 지수는 2027년 1월 4일 미국장 개장 전 아이온큐가 이퀴터블 홀딩스를 대신해 S&P 중형주 400 지수에 들어간다고 발표했습니다. 편입 발표와 실제 지수 구성 변경 사이에 시차가 있습니다.[1][5]"
     },
     {
       "kind": "heading",
-      "text": "주말 산업 소식"
+      "text": "시장 수치와 다음 일정"
     },
     {
       "kind": "paragraph",
-      "text": "미 교통부는 금요일 저녁 이륙 중단 해제와 별도로, 문제가 발생한 관제 통신 장비를 일요일에도 진단 중이라고 밝혔습니다. Reuters가 인용한 FlightAware 집계에 따르면 일요일 보도 당시 미국에서 1,600편 넘게 취소됐고 약 3,600편이 지연됐습니다. 더피 장관의 월요일 완전 정상화는 당시 전망이며, 항공사별 결항과 지연이 실제로 줄어드는지가 확인할 대목입니다.[4]"
+      "text": "12월 29일 미국 정규장 종가와 전 거래일 대비 등락률입니다. S&P 500은 7,393.40(-0.34%), 다우는 50,455.94(-0.05%), 나스닥 종합은 24,936.33(-0.61%), 러셀 2000은 2,686.33(-0.22%)으로 마쳤습니다.[1][2]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "미 재무부가 뉴욕시간 오후 3시 30분 무렵 매수 호가를 바탕으로 산출한 29일 국채 파 수익률은 2년물 4.85%로 전날과 같았고, 10년물은 5.04%에서 5.07%로 3bp 올랐습니다. 두 만기의 금리 차는 19bp에서 22bp로 벌어졌습니다.[6]"
+    },
+    {
+      "kind": "paragraph",
+      "text": "12월 31일 04:00 KST에 연준이 12월 8~9일 연방공개시장위원회(FOMC) 의사록을 공개합니다. 물가와 추가 금리 조정의 필요성을 두고 참석자들의 평가가 얼마나 갈렸는지 확인합니다.[1][7]"
     },
     {
       "kind": "heading",
-      "text": "마지막 거래일 수치와 다음 일정"
+      "text": "Anthracite 관점 · AI 해석"
     },
     {
       "kind": "paragraph",
-      "text": "11월 13일 정규장 종가(12일 대비): S&P500 7,561.67(−0.40%), 다우 52,347.55(+0.10%), 나스닥 종합 25,136.27(−0.91%), 러셀2000 2,790.49(−0.3%). 필라델피아 반도체지수는 3.4% 내렸습니다.[1]"
-    },
-    {
-      "kind": "paragraph",
-      "text": "미 재무부 11월 13일 약 15:30 EST 매수 호가 기반 파 수익률은 2년 4.88%(+2bp), 10년 5.15%(+5bp)로 12일 같은 기준보다 올랐습니다. NYMEX WTI 2026년 12월물은 13일 배럴당 88.56달러에 결제돼 전일 결제 대비 0.18달러(0.20%) 내렸습니다.[5][6]"
-    },
-    {
-      "kind": "paragraph",
-      "text": "2026년 11월 16일 22:30 KST · 뉴욕 연은 엠파이어스테이트 제조업 조사: 종합 경기판단지수와 신규 주문·출하 지수.[7]"
-    },
-    {
-      "kind": "paragraph",
-      "text": "2026년 11월 17일 22:30 KST(익일) · 미국 10월 소매·외식 매출 잠정치: 가격 변동을 별도로 제거하지 않은 소매·외식 매출의 전월비.[7]"
-    },
-    {
-      "kind": "paragraph",
-      "text": "2026년 11월 18일 07:00 KST(미국 동부 17일 오후) · 엔비디아 실적 설명회: 10월 25일 종료된 회계연도 2027년 3분기 실적과 경영진 설명.[8]"
+      "text": "2년물 수익률이 그대로인 날 장기금리가 오르고 반도체주가 동반 하락한 점은 장기 투자비 회수에 대한 우려와 맞닿아 있습니다. 다만 구글의 보안 사건과 수출 규제 이슈도 겹쳤습니다. 다음 거래일에 10년물 금리가 내려가도 반도체주가 지수보다 계속 약하다면 금리만으로는 설명하기 어려운 업종별 부담을 더 살펴볼 필요가 있습니다.[1][3][6]"
     }
   ],
   "sources": [
     {
       "id": 1,
-      "label": "Reuters·AP | 11월 13일 미국장 마감",
-      "url": "https://www.reuters.com/business/nasdaq-futures-dip-nvidia-tumult-keeps-investors-edge-2026-11-13/",
-      "accessNote": "금요일 정규장 종가입니다. 러셀2000의 등락률은 AP 반올림입니다.",
-      "links": [
-        {
-          "label": "AP 지수 마감",
-          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-12c1e8155fb85c3c7b09e058ed6d3c74"
-        }
-      ]
+      "label": "Reuters | 미국 증시 마감과 업종별 흐름",
+      "url": "https://www.streetinsider.com/Reuters/Wall%2BSt%2Beases%2Bas%2BAI%2Bworries,%2Brising%2Byields%2Bspur%2Bcaution/27520315.html",
+      "accessNote": "StreetInsider 게재본입니다. 상단 시각은 장 전으로 표시돼 있어 마감 수치가 반영된 본문을 AP와 대조했습니다."
     },
     {
       "id": 2,
-      "label": "Reuters | 베선트 재무장관 인터뷰",
-      "url": "https://www.reuters.com/world/bessent-says-nvidia-must-go-outside-company-find-new-ceo-2026-11-15/",
-      "accessNote": "장관의 방송 발언과 회사 결정은 구분했습니다. 발언은 새 규제의 공표가 아닙니다."
+      "label": "AP | 12월 29일 미국 주요 주가지수",
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-a258be904578b15928e8122c9aebd531",
+      "accessNote": "등락률은 종가와 전일 대비 하락 폭에서 계산해 소수점 둘째 자리까지 표시했습니다."
     },
     {
       "id": 3,
-      "label": "NVIDIA | CEO 교체 공식 발표",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx",
-      "accessNote": "11월 12일 배경 자료로, 임시 체제와 후보 검토 범위를 확인했습니다."
+      "label": "Google | 테스트 환경 침해에 관한 12월 29일 발표",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "accessNote": "발표 시점까지의 조사에 관한 구글 측 설명입니다."
     },
     {
       "id": 4,
-      "label": "미 교통부·Reuters | 일요일 운항 차질",
-      "url": "https://www.transportation.gov/briefing-room/icymi-trumps-transportation-secretary-sean-p-duffy-provides-update-across-sunday",
-      "accessNote": "교통부 설명과 Reuters가 인용한 당일 FlightAware 집계를 구분했습니다. 건수는 보도 당시 집계입니다.",
-      "links": [
-        {
-          "label": "Reuters 당일 항공편과 장관 발언",
-          "url": "https://www.reuters.com/world/us/us-air-travel-disruptions-continue-into-third-day-2026-11-15/"
-        }
-      ]
+      "label": "Stock Analysis | 알파벳 A주 정규장 시세",
+      "url": "https://stockanalysis.com/stocks/googl/",
+      "accessNote": "12월 29일 16:00 EST 기준입니다. 실시간 페이지여서 이후 가격은 바뀔 수 있습니다."
     },
     {
       "id": 5,
-      "label": "미 재무부 | 일별 파 수익률",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve",
-      "accessNote": "11월 12일과 13일 동일 만기와 매수 호가 기준을 비교했습니다."
+      "label": "S&P Dow Jones Indices | 아이온큐 편입 공지(PDF)",
+      "url": "https://www.spglobal.com/spdji/en/documents/indexnews/announcements/20261228-1486181/1486181_flex5eqh4csr6.pdf#page=1",
+      "accessNote": "12월 28일 발표한 지수 변경 계획입니다."
     },
     {
       "id": 6,
-      "label": "WSJ·Reuters | 금요일 WTI 결제",
-      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-middle-east-supply-risks-persist-2066e758",
-      "accessNote": "WSJ의 계약월과 Reuters의 결제 등락폭을 대조했습니다.",
+      "label": "미 재무부 | 일별 국채 파 수익률",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value=2026",
+      "accessNote": "공식 XML에서 두 거래일의 2년물과 10년물을 비교했습니다.",
       "links": [
         {
-          "label": "Reuters 원유 결제",
-          "url": "https://www.reuters.com/business/energy/oil-prices-set-second-weekly-decline-trump-stay-with-iran-blockade-2026-11-13/"
+          "label": "산출 방법과 관측 시각",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
         }
       ]
     },
     {
       "id": 7,
-      "label": "뉴욕 연은·미 인구조사국·NYSE | 일정",
-      "url": "https://www.newyorkfed.org/research/calendars/i-nov26.html",
-      "accessNote": "공식 동부 시각을 한국시간으로 변환했습니다.",
-      "links": [
-        {
-          "label": "엠파이어스테이트 조사 항목",
-          "url": "https://www.newyorkfed.org/survey/empire/empiresurvey_overview.html"
-        },
-        {
-          "label": "인구조사국 소매 일정",
-          "url": "https://www.census.gov/retail/release_schedule.html"
-        },
-        {
-          "label": "소매 통계 공표 항목",
-          "url": "https://www.census.gov/retail/sales.html?os=vb_73KQVPgiFno_journeysDtrue"
-        },
-        {
-          "label": "NYSE 거래시간·휴장일",
-          "url": "https://www.nyse.com/trade/hours-calendars"
-        }
-      ]
+      "label": "연방준비제도 | 2026년 12월 일정",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "accessNote": "12월 30일 오후 2시 미국 동부시간에 14시간을 더해 한국시간으로 환산했습니다."
     },
     {
       "id": 8,
-      "label": "NVIDIA | 3분기 실적 설명회",
-      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/",
-      "accessNote": "회사 공지의 설명회 시작 시각이며 실적 배포 시각과 구별됩니다."
+      "label": "NYSE Group | 2026년 휴장 및 조기 폐장 일정",
+      "url": "https://ir.theice.com/press/news-details/2023/NYSE-Group-Announces-2024-2025-and-2026-Holiday-and-Early-Closings-Calendar/default.aspx",
+      "accessNote": "12월 24일은 조기 폐장, 25일은 휴장일입니다."
     }
   ],
-  "dataNote": "같은 AI 모델이 원문을 자체 대조했습니다. 독립 검증이나 사람의 승인은 아니며, 일요일 소식과 금요일 가격을 구분했습니다.",
+  "dataNote": "같은 AI 모델이 원문과 수치를 자체 대조했습니다. 독립 검증이나 사람의 승인을 거치지 않았습니다.",
   "corrections": [],
   "homepage": {
-    "headline": "엔비디아 후임 인선에 미 재무장관 발언, 항공편 차질 지속[2][3][4]",
-    "stocks": [],
-    "assets": [
+    "headline": "미 10년물 금리 상승에 기술주 약세…구글, 제미나이 코드 유출 발표[1][3][6]",
+    "stocks": [
       {
-        "label": "미국 10년물",
-        "value": "5.15%",
-        "change": "+5bp",
-        "basis": "11월 13일 약 15:30 EST 미 재무부 매수 호가 기반 파 수익률, 12일 같은 기준 대비.",
+        "name": "알파벳 A",
+        "ticker": "GOOGL",
+        "change": "-1.59%",
+        "reason": "구글이 제미나이 두 모델의 코드 사본 유출을 공개했습니다. 고객 데이터 무단 접근 징후는 발견하지 못했다고 밝혔습니다.",
+        "basis": "12월 29일 미국 정규장 종가 기준",
         "sourceIds": [
-          5
+          1,
+          3,
+          4
         ]
       },
       {
-        "label": "WTI 2026년 12월물",
-        "value": "88.56달러/배럴",
-        "change": "−0.18달러/배럴 (−0.20%)",
-        "basis": "NYMEX 선물 11월 13일 결제, 12일 결제 대비.",
+        "name": "아이온큐",
+        "ticker": "IONQ",
+        "change": "+8.4%",
+        "reason": "S&P 중형주 400 지수 편입 발표 다음 날 올랐습니다. 지수 변경은 2027년 1월 4일 개장 전에 이뤄집니다.",
+        "basis": "12월 29일 미국 정규장 종가 기준",
+        "sourceIds": [
+          1,
+          5
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "label": "미 국채 10년물",
+        "value": "5.07%",
+        "change": "+3bp",
+        "basis": "12월 29일 뉴욕 15:30 무렵 호가 기반 미 재무부 파 수익률 · 28일 대비",
+        "sourceIds": [
+          6
+        ]
+      },
+      {
+        "label": "미 국채 2년물",
+        "value": "4.85%",
+        "change": "0bp",
+        "basis": "12월 29일 뉴욕 15:30 무렵 호가 기반 미 재무부 파 수익률 · 28일 대비",
         "sourceIds": [
           6
         ]
@@ -173,27 +187,12 @@
     ],
     "events": [
       {
-        "at": "2026-11-16T22:30:00+09:00",
-        "label": "뉴욕 연은 엠파이어스테이트 제조업 조사",
-        "detail": "종합 경기판단지수와 신규 주문·출하 지수",
+        "at": "2026-12-31T04:00:00+09:00",
+        "label": "12월 FOMC 의사록 공개",
+        "detail": "물가와 추가 금리 조정의 필요성을 두고 참석자들의 평가가 얼마나 갈렸는지 확인합니다.",
         "sourceIds": [
+          1,
           7
-        ]
-      },
-      {
-        "at": "2026-11-17T22:30:00+09:00",
-        "label": "미국 10월 소매·외식 매출 잠정치",
-        "detail": "가격 변동을 별도로 제거하지 않은 소매·외식 매출의 전월비",
-        "sourceIds": [
-          7
-        ]
-      },
-      {
-        "at": "2026-11-18T07:00:00+09:00",
-        "label": "엔비디아 실적 설명회",
-        "detail": "10월 25일 종료된 회계연도 2027년 3분기 실적과 경영진 설명",
-        "sourceIds": [
-          8
         ]
       }
     ]
