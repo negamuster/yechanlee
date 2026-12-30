@@ -1,7 +1,7 @@
 import MarketClocks from './MarketClocks'
 import { useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { desktopLinks, desktopSection } from '../lib/navigation'
+import { contactLinks, desktopLinks, desktopSection } from '../lib/navigation'
 import './SiteHeader.css'
 import SiteSearch from './SiteSearch'
 export default function SiteHeader() {
@@ -22,8 +22,9 @@ export default function SiteHeader() {
       <div className="site-contact">
         <button type="button" aria-expanded={contactOpen} aria-controls="site-contact-links" onClick={() => setContactOpen(!contactOpen)}>Contact {contactOpen ? '−' : '+'}</button>
         {contactOpen && <div id="site-contact-links" className="site-contact-links">
-          <a href="https://negamuster.github.io/" target="_blank" rel="noopener noreferrer">Personal Profile ↗</a>
-          <a href="https://www.linkedin.com/in/yechanlee030102" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          {contactLinks.map(({ href, label }) => (
+            <a key={href} href={href} target="_blank" rel="noopener noreferrer">{label} ↗</a>
+          ))}
         </div>}
       </div>
       <button ref={menuToggle} className="site-menu-toggle" type="button" aria-expanded={open} aria-controls="site-menu" onClick={() => setOpen(!open)}>메뉴 {open ? '닫기' : '열기'}</button>
