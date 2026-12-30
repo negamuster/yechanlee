@@ -44,7 +44,10 @@ test('the header and share card use black lettering on their original background
   for (const [asset, background] of [['raku-logo.svg', '#FFFFFF'], ['raku-social.svg', '#F7F9FC']]) {
     const svg = load(readFileSync(new URL('public/'+asset, root), 'utf8'), { xml: true })
     assert.equal(svg('rect').attr('fill'), background)
-    for (const word of ['RAKU', 'RESEARCH']) {
+    const words = asset === 'raku-logo.svg' ? ['RAKU'] : ['RAKU', 'RESEARCH']
+    assert.equal(svg('title').text(), words.join(' '))
+    assert.equal(svg('g[aria-label]').length, words.length)
+    for (const word of words) {
       assert.equal(svg('g[aria-label="'+word+'"]').attr('fill'), '#000000')
     }
   }

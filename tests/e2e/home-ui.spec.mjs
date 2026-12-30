@@ -451,9 +451,10 @@ test('header clocks stay centered without covering navigation and the market str
     await expect(page.locator('.market-ticker-item').first()).toBeVisible()
     if (width > 700) await expect(page.locator('.home-briefing')).not.toHaveClass(/is-mobile/)
     await fontsReady(page)
-    const brand = page.getByRole('link', { name: 'RAKU RESEARCH', exact: true })
+    const brand = page.getByRole('link', { name: 'RAKU', exact: true })
     await expect(brand).toHaveAttribute('href', '/')
     await expect(brand.locator('img')).toHaveJSProperty('naturalWidth', 1016)
+    await expect(brand.locator('img')).toHaveJSProperty('naturalHeight', 216)
     const layout = await page.evaluate(() => {
       const box = selector => { const r = document.querySelector(selector).getBoundingClientRect(); return { top: r.top, bottom: r.bottom, left: r.left, right: r.right, height: r.height, center: r.top + r.height / 2 } }
       const clocks = box('.market-clocks'), header = box('.site-header'), quote = box('.market-ticker-item')
