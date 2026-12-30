@@ -14,7 +14,7 @@ export const toolLinks = [
 export const contactLinks = [
   { href: 'https://negamuster.github.io/', label: 'Personal Profile' },
   { href: 'https://www.linkedin.com/in/yechanlee030102', label: 'LinkedIn' },
-  { href: 'https://www.instagram.com/anthracite_investing/', label: 'Instagram' },
+  { href: 'https://www.instagram.com/raku_research/', label: 'Instagram' },
 ]
 export const desktopLinks = [{ to: '/', label: '홈' }, ...marketLinks, ...toolLinks, { to: '/saved', label: '저장한 항목' }]
 
