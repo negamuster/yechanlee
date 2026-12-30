@@ -10,10 +10,15 @@
 .market-ticker-time { display: block; font-size: var(--ui-font-caption); color: var(--ui-muted); margin-top: 1px; line-height: 1.5; }
 .market-ticker .ticker-up { color: #07843f; }.market-ticker .ticker-down { color: #c93434; }
 .market-ticker-message { font-size: 13px; color: #666; padding: 6px 32px; }
-.market-ticker-track.is-paused, .market-ticker-window:hover .market-ticker-track, .market-ticker-window:focus-within .market-ticker-track { animation-play-state: paused; }
+.market-ticker-track.is-paused, .market-ticker-window:has(:focus-visible) .market-ticker-track { animation-play-state: paused; }
+@media (hover: hover) and (pointer: fine) {
+  .market-ticker-window:hover .market-ticker-track { animation-play-state: paused; }
+}
 .market-ticker-item:focus-visible, .market-ticker button:focus-visible { outline: 2px solid #444; outline-offset: -3px; }
 @keyframes market-scroll { to { transform: translateX(-50%); } }
-@media (prefers-reduced-motion: reduce) { .market-ticker-track { animation: none; }.market-ticker-window { overflow-x: auto; }.market-ticker-group[aria-hidden="true"] { display: none; } }
+.market-ticker.is-static .market-ticker-track { animation: none; }
+.market-ticker.is-static .market-ticker-window { overflow-x: auto; }
+.market-ticker.is-static .market-ticker-group[aria-hidden="true"] { display: none; }
 @media (max-width: 560px) { .market-ticker-meta { padding-left: 16px; gap: 10px; } }
 
 

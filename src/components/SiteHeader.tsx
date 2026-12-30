@@ -17,7 +17,7 @@ export default function SiteHeader() {
     <div className="site-header-shell">
     <div className="site-header-top">
       <NavLink to="/" className="site-brand" onClick={close}>
-        <img src="/raku-logo.svg?v=3" alt="RAKU" width="1016" height="216" />
+        <img src="/raku-logo.svg?v=4" alt="RAKU RESEARCH" width="1016" height="356" />
       </NavLink>
       <SiteSearch onSelect={close} />
       <MarketClocks />
