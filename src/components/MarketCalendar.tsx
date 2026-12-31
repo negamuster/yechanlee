@@ -95,12 +95,13 @@ export default function MarketCalendar({ full = false }: { full?: boolean }) {
     } catch { setExportMessage('일정 파일을 만들지 못했습니다. 다시 시도해 주세요.') }
   }
   const agenda = <>
-    <div className="calendar-selected-heading">{prettyDate(selected)} 일정 <span>{selected === today ? '오늘 · ' : ''}{loading && !hasData ? '확인 중' : `${selectedEvents.length}건`}{full && ` · ${focus === 'major' ? '주요 일정만' : focus === 'watched' ? '관심 종목 실적만' : '주요 일정 우선'}`}</span></div>
+    <div className="calendar-selected-heading">{prettyDate(selected)} 일정 <span>{selected === today ? '오늘 · ' : ''}{loading && !selectedEvents.length ? '확인 중' : !selectedEvents.length && missingSources.length ? '확인 불완전' : `${selectedEvents.length}건`}{full && ` · ${focus === 'major' ? '주요 일정만' : focus === 'watched' ? '관심 종목 실적만' : '주요 일정 우선'}`}</span></div>
     <div id={`${infoId}-agenda`} className={`calendar-list${agendaExpanded ? ' is-expanded' : ''}`} aria-busy={loading} key={`${selected}:${category}:${focus}`} tabIndex={0} aria-label="선택한 날짜 일정">
       <ResourceState label="일정 데이터" loading={loading} error={failed} hasData={hasData} stale={issues.length > 0}
         failureMessage={hasData ? '일정 일부를 확인하지 못했습니다.' : '일정을 불러오지 못했습니다.'}
         failureDetail={missingSources.join(' · ')} onRetry={() => setReload(n => n + 1)} />
       {!loading && !selectedEvents.length && !failed && !issues.length && <p className="calendar-message" role="status">{focus === 'all' ? '선택한 날짜에 등록된 일정이 없어요.' : '선택한 날짜에 이 필터에 맞는 일정이 없어요.'}</p>}
+      {earnings.data?.sources.some(s => s.date === selected && s.name.startsWith('Alpha Vantage') && s.state !== 'unavailable') && <p className="calendar-time-note">Nasdaq 조회 지연으로 Alpha Vantage 공개 예시에 포함된 일부 예상 일정만 표시합니다. 기업 IR에서 발표일을 확인하세요.</p>}
       <div className="calendar-day"><ul>{visibleEvents.map(event => <li key={event.id} className={`calendar-event calendar-${event.category.toLowerCase()}${event.ticker && watched.has(event.ticker) ? ' is-watched' : ''}${event.major ? ' is-major' : ''}`}>
         <div className="calendar-event-meta">{event.ticker && watched.has(event.ticker) && <span className="calendar-watch-badge">★ 관심 종목</span>}<span className="calendar-category">{labels[event.category]}</span>{event.major && <span className="calendar-major">주요</span>}<span>{event.allDay ? '종일 (미국 날짜)' : event.startAt ? `${stamp(event.startAt)} ${zoneLabel}` : event.session === 'pre' ? '장전 (미국)' : event.session === 'post' ? '장후 (미국)' : '시간 미정 (미국)'}</span></div>
         <a className="calendar-event-title" title={event.title} href={event.sourceUrl} target="_blank" rel="noopener noreferrer">{language === 'ko' ? koreanTitle(event) : event.title} ↗</a>
