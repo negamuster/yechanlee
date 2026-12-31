@@ -101,7 +101,8 @@ export default function MarketCalendar({ full = false }: { full?: boolean }) {
         failureMessage={hasData ? '일정 일부를 확인하지 못했습니다.' : '일정을 불러오지 못했습니다.'}
         failureDetail={missingSources.join(' · ')} onRetry={() => setReload(n => n + 1)} />
       {!loading && !selectedEvents.length && !failed && !issues.length && <p className="calendar-message" role="status">{focus === 'all' ? '선택한 날짜에 등록된 일정이 없어요.' : '선택한 날짜에 이 필터에 맞는 일정이 없어요.'}</p>}
-      {earnings.data?.sources.some(s => s.date === selected && s.name.startsWith('Alpha Vantage') && s.state !== 'unavailable') && <p className="calendar-time-note">Nasdaq 조회 지연으로 Alpha Vantage 공개 예시에 포함된 일부 예상 일정만 표시합니다. 기업 IR에서 발표일을 확인하세요.</p>}
+      {earnings.data?.sources.filter(s => s.date === selected && ['snapshot', 'stale'].includes(s.state)).map(s =>
+        <p key={s.name} className="calendar-time-note">Nasdaq 저장 일정 · {s.updatedAt ? stamp(s.updatedAt) + ' ' + zoneLabel : '확인 시각 없음'} 기준 · 기업 IR에서 발표일을 확인하세요.</p>)}
       <div className="calendar-day"><ul>{visibleEvents.map(event => <li key={event.id} className={`calendar-event calendar-${event.category.toLowerCase()}${event.ticker && watched.has(event.ticker) ? ' is-watched' : ''}${event.major ? ' is-major' : ''}`}>
         <div className="calendar-event-meta">{event.ticker && watched.has(event.ticker) && <span className="calendar-watch-badge">★ 관심 종목</span>}<span className="calendar-category">{labels[event.category]}</span>{event.major && <span className="calendar-major">주요</span>}<span>{event.allDay ? '종일 (미국 날짜)' : event.startAt ? `${stamp(event.startAt)} ${zoneLabel}` : event.session === 'pre' ? '장전 (미국)' : event.session === 'post' ? '장후 (미국)' : '시간 미정 (미국)'}</span></div>
         <a className="calendar-event-title" title={event.title} href={event.sourceUrl} target="_blank" rel="noopener noreferrer">{language === 'ko' ? koreanTitle(event) : event.title} ↗</a>

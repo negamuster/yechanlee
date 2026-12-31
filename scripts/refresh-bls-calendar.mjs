@@ -1,7 +1,7 @@
-import { mkdir, writeFile, rename } from 'node:fs/promises'
+import { readFile, mkdir, writeFile, rename } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
-import { refreshCalendarSnapshots } from '../lib/calendar-refresh.js'
-const headers = { 'User-Agent': 'AnthraciteCalendar/1.0 (+https://github.com/negamuster/yechanlee)' }
+import { refreshCalendarSnapshots, refreshEarnings } from '../lib/calendar-refresh.js'
+const headers = { 'User-Agent': 'RAKUCalendar/1.0 (+https://github.com/negamuster/yechanlee)' }
 async function download(url) {
   const response = await fetch(url, { headers, signal: AbortSignal.timeout(20000) })
   if (!response.ok) throw new Error(`HTTP ${response.status}`)
@@ -14,4 +14,14 @@ async function save(name, snapshot) {
   await writeFile(temporary, JSON.stringify(snapshot, null, 2) + '\n')
   await rename(temporary, destination)
 }
-await refreshCalendarSnapshots({ download, save })
+const previous = JSON.parse(await readFile(new URL('../data/bls-calendar.json', import.meta.url), 'utf8'))
+const earningsByDate = await refreshEarnings({ previous: previous.earningsByDate })
+let official = previous
+try {
+  await refreshCalendarSnapshots({ download, save: async (name, snapshot) => {
+    if (name === 'bls-calendar.json') official = snapshot
+    else await save(name, snapshot)
+  } })
+} finally {
+  await save('bls-calendar.json', { ...official, earningsByDate })
+}
