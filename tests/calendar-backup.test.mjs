@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { createCalendarHandler, SOURCES } from '../lib/calendar.js'
-import { refreshEarnings } from '../lib/calendar-refresh.js'
+import { refreshCalendarSnapshots, refreshEarnings } from '../lib/calendar-refresh.js'
 import { FRED_RELEASES, FRED_URL } from '../lib/fred-calendar.js'
 
 const now = () => Date.parse('2026-12-31T15:00:00Z')
@@ -32,11 +32,15 @@ test('expired Nasdaq records never turn failure into empty results', async () =>
   }
 })
 test('refresh keeps failed dates at original time and removes confirmed empty days', async () => {
-  const days = await refreshEarnings({ now, previous: blsSnapshot.earningsByDate, log: { warn() {} }, fetchImpl: async url => {
+  const { days, verified } = await refreshEarnings({ now, previous: blsSnapshot.earningsByDate, log: { warn() {} }, fetchImpl: async url => {
     if (url.endsWith('01-05')) return Response.json({ data: { rows: null } })
     if (url.endsWith('01-06')) return Response.json({ data: { rows: [{ symbol: 'DDD', name: 'D' }] } })
     throw new Error('offline')
   } })
+  assert.equal(verified, 2)
+  const status = await refreshCalendarSnapshots({ now, earningsVerified: verified > 0, log: { warn() {} }, download: async () => { throw new Error("offline") } })
+  assert.equal(status.bls.status, "unavailable")
+  assert.equal(status.fred.status, "unavailable")
   assert.deepEqual(days['2027-01-04'], record)
   assert.equal(days['2027-01-05'], undefined)
   assert.deepEqual(days['2027-01-06'].rows, [['DDD', 'D', 'unknown']])

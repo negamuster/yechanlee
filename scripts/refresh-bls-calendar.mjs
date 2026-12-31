@@ -15,10 +15,10 @@ async function save(name, snapshot) {
   await rename(temporary, destination)
 }
 const previous = JSON.parse(await readFile(new URL('../data/bls-calendar.json', import.meta.url), 'utf8'))
-const earningsByDate = await refreshEarnings({ previous: previous.earningsByDate })
+const { days: earningsByDate, verified } = await refreshEarnings({ previous: previous.earningsByDate })
 let official = previous
 try {
-  await refreshCalendarSnapshots({ download, save: async (name, snapshot) => {
+  await refreshCalendarSnapshots({ download, earningsVerified: verified > 0, save: async (name, snapshot) => {
     if (name === 'bls-calendar.json') official = snapshot
     else await save(name, snapshot)
   } })
